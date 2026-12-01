@@ -1,4 +1,4 @@
-"""Vercel ASGI entrypoint; application initialization is delegated to the root module."""
+"""Vercel ASGI entrypoint."""
 
 from main import app
 
